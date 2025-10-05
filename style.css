@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0%;
+}
+.header{
+    background: linear-gradient(rgb(93, 8, 73), rgb(46, 6, 46));
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.header img{
+    width: 50px;
+    height: 50px;
+}
+.header h1{
+    font-family:cursive;
+    color: bisque;
+}
+.navigation{
+    padding: 15px;
+    background-color: purple;
+    box-shadow: 1px 1px 10px 1px antiquewhite;
+}
+.nav {
+    text-align: center;
+    padding: 5px;
+}
+.nav a{
+    padding: 10px;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(34, 128, 223);
+    font-size: 25px;
+}
+.box{
+    display: inline-flex;
+    padding: 15px;
+    background: linear-gradient(rgb(93, 8, 73), rgb(46, 6, 46));
+}
+.box1, .box2, .box3, .box4, .box5{
+    text-align: center;
+    padding: 5px;
+    border: 1px solid rgb(115, 19, 72);
+}
+.box1 h3, .box2 h3, .box3 h3, .box4 h3, .box5 h3{
+    padding: 5px;
+    font-family: cursive;
+    color: bisque
+}
+.box1 img{
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+}
+.box1 img, .box1 p, .box2 p, .box3 p, .box4 p, .box5 p{
+    padding: 20px;
+    font-size: large;
+    font-style: italic;
+    color: bisque;
+}
+.footer{
+    padding: 15px;
+    background-color: purple;
+}
+.footer p{
+    text-align: center;
+    color: aliceblue;
+    font-size: large;
+
+}
